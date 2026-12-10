@@ -1,5 +1,5 @@
 {
-  "last_fear_greed": 7,
+  "last_fear_greed": 5,
   "alerted_dca": [
     "ATOM_FAIR_VALUE",
     "XRP_FAIR_VALUE",
@@ -16,7 +16,11 @@
     "XRP_DEEP_VALUE",
     "ETH_DEEP_VALUE",
     "SOL_DEEP_VALUE",
-    "BNB_DEEP_VALUE"
+    "BNB_DEEP_VALUE",
+    "LINK_FAIR_VALUE",
+    "DOT_DEEP_VALUE",
+    "LTC_FAIR_VALUE",
+    "ATOM_DEEP_VALUE"
   ],
   "last_weekly_reminder": null
 }
